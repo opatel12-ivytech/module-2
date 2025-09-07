@@ -1,0 +1,101 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0" version="28.2.0">
+  <diagram name="Page-1" id="JEowXhnsQQiGFNbheTPK">
+    <mxGraphModel dx="2613" dy="924" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="DQzNVWfG4ID8gE640VTW-1" value="Excersice 2 - Hazel’s Housecleaning Service with Material Costs" style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;shadow=1;fontSize=16.7;spacing=9;strokeColor=none;strokeOpacity=100;fillColor=#ffe342;strokeWidth=0;lucidId=QHuO6upjcAKf;" vertex="1" parent="1">
+          <mxGeometry x="-840" y="877" width="218" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-2" value="&lt;div style=&quot;display: flex; justify-content: center; text-align: center; align-items: baseline; font-size: 0; line-height: 1.25;margin-top: -2px;&quot;&gt;&lt;span&gt;&lt;span style=&quot;font-size:16.7px;&quot;&gt;Variables:&#xa;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;display: flex; justify-content: center; text-align: center; align-items: baseline; font-size: 0; line-height: 1.25;margin-top: -2px;&quot;&gt;&lt;span&gt;&lt;span style=&quot;font-size:16.7px;&quot;&gt;customerName = string (customer&#39;s name)&#xa;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;display: flex; justify-content: center; text-align: center; align-items: baseline; font-size: 0; line-height: 1.25;margin-top: -2px;&quot;&gt;&lt;span&gt;&lt;span style=&quot;font-size:16.7px;&quot;&gt;numHours = float (number of hours)&#xa;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;display: flex; justify-content: center; text-align: center; align-items: baseline; font-size: 0; line-height: 1.25;margin-top: -2px;&quot;&gt;&lt;span&gt;&lt;span style=&quot;font-size:16.7px;&quot;&gt;wholesaleMaterialCost = float (Cost of Wholesale Material)&#xa;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;display: flex; justify-content: center; text-align: center; align-items: baseline; font-size: 0; line-height: 1.25;margin-top: -2px;&quot;&gt;&lt;span&gt;&lt;span style=&quot;font-size:16.7px;&quot;&gt;totalMaterialCost = float (Cost of Total Material)&#xa;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;display: flex; justify-content: center; text-align: center; align-items: baseline; font-size: 0; line-height: 1.25;margin-top: -2px;&quot;&gt;&lt;span&gt;&lt;span style=&quot;font-size:16.7px;&quot;&gt;laborCost = float (Cost of Labor)&#xa;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;display: flex; justify-content: center; text-align: center; align-items: baseline; font-size: 0; line-height: 1.25;margin-top: -2px;&quot;&gt;&lt;span&gt;&lt;span style=&quot;font-size:16.7px;&quot;&gt;totalCost = float (Total Cost)&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;" style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;shadow=1;fontSize=13;spacing=9;strokeColor=none;strokeOpacity=100;fillColor=#ffe342;strokeWidth=0;lucidId=8HuOCg700pWa;" vertex="1" parent="1">
+          <mxGeometry x="-600" y="801" width="350" height="196" as="geometry" />
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-4" value="Enter Customer Name&#xa;&#xa;customerName" style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;shape=parallelogram;perimeter=parallelogramPerimeter;anchorPointDirection=0;fontSize=15.5;spacing=9;strokeOpacity=0;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ff80df;strokeWidth=2.3;lucidId=KJuODiOvFF9i;" vertex="1" parent="1">
+          <mxGeometry x="-700" y="1025" width="157" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-6" value="Enter Number of Hours and Hourly Rate&#xa;&#xa;numHours &amp; hourlyRate" style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;shape=parallelogram;perimeter=parallelogramPerimeter;anchorPointDirection=0;fontSize=15.5;spacing=9;strokeOpacity=0;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ff80df;strokeWidth=2.3;lucidId=bKuOa-NbtKYY;" vertex="1" parent="1">
+          <mxGeometry x="-539" y="1010.5" width="410" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-7" value="" style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#3a414a;strokeOpacity=100;strokeWidth=0.8;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=block;endFill=1;exitX=0.9;exitY=0.5;exitPerimeter=0;entryX=0.1;entryY=0.5;entryPerimeter=0;lucidId=7KuOzS3bAcVA;" edge="1" parent="1" source="DQzNVWfG4ID8gE640VTW-4" target="DQzNVWfG4ID8gE640VTW-6">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-8" value="Enter Wholesale Material Cost&#xa;&#xa;wholesaleMaterialCost" style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;shape=parallelogram;perimeter=parallelogramPerimeter;anchorPointDirection=0;fontSize=15.5;spacing=9;strokeOpacity=0;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ff80df;strokeWidth=2.3;lucidId=-KuOk0SmDhLa;" vertex="1" parent="1">
+          <mxGeometry x="-111" y="1020" width="311" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-9" value="" style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#3a414a;strokeOpacity=100;strokeWidth=0.8;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=block;endFill=1;exitX=0.9;exitY=0.5;exitPerimeter=0;entryX=0.05;entryY=0.5;entryPerimeter=0;lucidId=JLuOvaz3PVhk;" edge="1" parent="1" source="DQzNVWfG4ID8gE640VTW-6" target="DQzNVWfG4ID8gE640VTW-8">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#000000,#B1B7BE);" edge="1" parent="1" source="DQzNVWfG4ID8gE640VTW-10" target="DQzNVWfG4ID8gE640VTW-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-10" value="Calculate totalMaterialCost = wholesaleMaterialCost + (wholesaleMaterialCost * 1.2)" style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=15.5;spacing=9;strokeOpacity=0;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#6db1ff;strokeWidth=2.3;lucidId=PLuOxCpr0JM3;" vertex="1" parent="1">
+          <mxGeometry x="240" y="997" width="185" height="149" as="geometry" />
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-11" value="" style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#3a414a;strokeOpacity=100;strokeWidth=0.8;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=block;endFill=1;exitX=0.95;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.55;entryPerimeter=0;lucidId=yMuObW8LjGth;" edge="1" parent="1" source="DQzNVWfG4ID8gE640VTW-8" target="DQzNVWfG4ID8gE640VTW-10">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-12" value="Calculate laborCost = numHours * hourlyRate (if hourly rate given)" style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=15.5;spacing=9;strokeOpacity=0;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#6db1ff;strokeWidth=2.3;lucidId=QMuOoZdAU3qG;" vertex="1" parent="1">
+          <mxGeometry x="450" y="1100" width="120" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-13" value="Calculate totalCost = totalMaterialCost + laborCost" style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=15.5;spacing=9;strokeOpacity=0;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#6db1ff;strokeWidth=2.3;lucidId=vkvOIgqXw2rl;" vertex="1" parent="1">
+          <mxGeometry x="215" y="1209" width="133" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-14" value="Display&#xa;customerName" style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;shape=parallelogram;perimeter=parallelogramPerimeter;anchorPointDirection=0;fontSize=15.5;spacing=9;strokeOpacity=0;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ff80df;strokeWidth=2.3;lucidId=rmvO5nsPDB-Q;" vertex="1" parent="1">
+          <mxGeometry x="5" y="1209" width="159" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-15" value="Display&#xa;numHours, hourlyRate, and laborCost" style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;shape=parallelogram;perimeter=parallelogramPerimeter;anchorPointDirection=0;fontSize=15.5;spacing=9;strokeOpacity=0;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ff80df;strokeWidth=2.3;lucidId=TmvOMyc99lOC;" vertex="1" parent="1">
+          <mxGeometry x="-190" y="1209" width="159" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-16" value="Display wholesaleMaterialCost and totalMaterialCost" style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;shape=parallelogram;perimeter=parallelogramPerimeter;anchorPointDirection=0;fontSize=15.5;spacing=9;strokeOpacity=0;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ff80df;strokeWidth=2.3;lucidId=~mvOL1CDgpG0;" vertex="1" parent="1">
+          <mxGeometry x="-430" y="1209" width="201" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-17" value="" style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#3a414a;strokeOpacity=100;strokeWidth=0.8;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=block;endFill=1;exitX=0;exitY=0.5;exitPerimeter=0;entryX=0.9;entryY=0.5;entryPerimeter=0;lucidId=WovOKrUFRT6S;" edge="1" parent="1" source="DQzNVWfG4ID8gE640VTW-13" target="DQzNVWfG4ID8gE640VTW-14">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-18" value="" style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#3a414a;strokeOpacity=100;strokeWidth=0.8;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=block;endFill=1;exitX=0.1;exitY=0.5;exitPerimeter=0;entryX=0.9;entryY=0.5;entryPerimeter=0;lucidId=XovObdIZ242E;" edge="1" parent="1" source="DQzNVWfG4ID8gE640VTW-14" target="DQzNVWfG4ID8gE640VTW-15">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-19" value="" style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#3a414a;strokeOpacity=100;strokeWidth=0.8;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=block;endFill=1;exitX=0.1;exitY=0.5;exitPerimeter=0;entryX=0.95;entryY=0.5;entryPerimeter=0;lucidId=ZovONYSpVFKf;" edge="1" parent="1" source="DQzNVWfG4ID8gE640VTW-15" target="DQzNVWfG4ID8gE640VTW-16">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#B1B7BE);" edge="1" parent="1" source="DQzNVWfG4ID8gE640VTW-20" target="DQzNVWfG4ID8gE640VTW-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-20" value="Display totalCost" style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;shape=parallelogram;perimeter=parallelogramPerimeter;anchorPointDirection=0;fontSize=15.5;spacing=9;strokeOpacity=0;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ff80df;strokeWidth=2.3;lucidId=3ovOe2~jJLP7;" vertex="1" parent="1">
+          <mxGeometry x="-680" y="1209" width="201" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-21" value="" style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#3a414a;strokeOpacity=100;strokeWidth=0.8;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=block;endFill=1;exitX=0.05;exitY=0.5;exitPerimeter=0;entryX=0.95;entryY=0.5;entryPerimeter=0;lucidId=gpvOnoiEuIMl;" edge="1" parent="1" source="DQzNVWfG4ID8gE640VTW-16" target="DQzNVWfG4ID8gE640VTW-20">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-25" value="" style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#3a414a;strokeOpacity=100;strokeWidth=0.8;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;lucidId=OqvOt7lV0SO2;" edge="1" parent="1" source="DQzNVWfG4ID8gE640VTW-12" target="DQzNVWfG4ID8gE640VTW-13">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#000000,#B1B7BE);" edge="1" parent="1" source="DQzNVWfG4ID8gE640VTW-26" target="DQzNVWfG4ID8gE640VTW-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-26" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Start&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#009079);" vertex="1" parent="1">
+          <mxGeometry x="-840" y="1036" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="DQzNVWfG4ID8gE640VTW-27" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;End&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#009079);" vertex="1" parent="1">
+          <mxGeometry x="-840" y="1215.5" width="120" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
